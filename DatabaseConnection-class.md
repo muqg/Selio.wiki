@@ -2,7 +2,7 @@ Class represents an extended version of [PDO](http://php.net/manual/en/class.pdo
 
 **Namespace:** [[selio\db|selio.db namespace]]
 
-# Methods
+## Methods
 #### exec
 ```PHP
 public function exec($query) : int
