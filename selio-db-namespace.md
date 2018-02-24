@@ -1,5 +1,5 @@
 # selio\db
-
+### Classes
 - [[Database|Database class]]
 - [[DatabaseConnection|DatabaseConnection class]]
 - [[DatabaseException|DatabaseException class]]
