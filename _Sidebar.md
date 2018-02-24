@@ -1,5 +1,4 @@
 # [[Home|Home]]
-# Installation
-# Introduction
-# Usage Guide
-# API
+# [[Installation|Installation]]
+# [[Examples and usage||Examples and usage]]
+# [[API|API]]
