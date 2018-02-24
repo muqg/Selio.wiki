@@ -15,7 +15,7 @@ Returns the number of rows that were modified or deleted by the SQL statement yo
 
 ---
 
-####query
+#### query
 ```PHP
 public function query($statement) : DatabaseStatement
 ```
