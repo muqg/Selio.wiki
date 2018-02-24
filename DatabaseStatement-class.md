@@ -2,7 +2,7 @@ Class respresents an extended version of [PDOStatement](http://php.net/manual/en
 
 **Namespace:** [[selio\db|selio.db namespace]]
 
-# Methods
+## Methods
 #### execute
 ```PHP
 public function execute($input_parameters = null)
