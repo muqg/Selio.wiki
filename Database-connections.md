@@ -1,7 +1,7 @@
-Selio manages database connections by using classes extending PHP's [PDO](http://php.net/manual/en/class.pdo.php) and [PDOStatement](http://php.net/manual/en/class.pdostatement.php) classes by adding minor improvements to them while still allowing to use Selio's database objects just like you would PDO and PDOStatement.
+Selio manages database connections by utilizing classes extending PHP's [PDO](http://php.net/manual/en/class.pdo.php) and [PDOStatement](http://php.net/manual/en/class.pdostatement.php). It adds minor improvements to them while still allowing to use Selio's database objects just like you would PDO and PDOStatement.
 
 ## The db.php file
-The _db.php_ file is located at */source/include/db.php and contains structured information about database connections used by Selio's classes. The file returns an array which is a list of arrays with information about the database connections:
+The _db.php_ file is located at _*/source/include/db.php_ and contains structured information about database connections used by Selio's classes. The file returns an array which is a list of arrays with information about the database connections:
 ```PHP
 'connection_name' => [
     'driver' => '',
@@ -54,7 +54,7 @@ $anotherConnection = $this->connectToDatabase('connection_name');
 $yetAnotherConnection = $this->connectToDatabase('another_connection_name');
 ```
 
-> **Note:** Selio's Database class stored any database connection objects and thus returns the existing connection on attempt to create a connection for the same connection name.
+> **Note:** Selio's Database class stores any database connection objects and thus returns the existing connection on attempt to create a connection for the same connection name.
 
 Base class' `connectToDatabase()` method is actually a wrapper around Database class' static `connect()` method and thus the latter can be used in classes and scripts that are not derived from Base:
 ```PHP
