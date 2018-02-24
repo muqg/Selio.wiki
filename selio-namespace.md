@@ -1,4 +1,4 @@
-# Namespace: selio\db
+# Namespace: selio
 ### Classes
 - [[Base|Base class]]
 - [[Core|Core class]]
