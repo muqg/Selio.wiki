@@ -1,3 +1,4 @@
+# DatabaseException
 The exception thrown by Selio's Database classes.
 
 **Namespace:** [[selio\db|selio.db namespace]]
