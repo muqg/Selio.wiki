@@ -1,4 +1,4 @@
-## [[Introduction|Introduction]]
+## [[Introduction|Home]]
 ## [[Installation|Installation]]
 ## [[Usage|Usage]]
 ## [[API|API]]
