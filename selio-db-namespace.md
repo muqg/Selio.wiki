@@ -1,4 +1,3 @@
-# Namespace
 ## selio\db
 
 # Contents
