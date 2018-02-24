@@ -1,7 +1,11 @@
 # Database
 **Namespace:** [[selio\db|selio.db namespace]]
-
+```PHP
+final class Database
+```
 This class handles database connections via [PDO](http://php.net/manual/en/class.pdo.php). It also loads the database dataset file and attempts to keep track of active database connections.
+
+---
 
 ## Constants
 #### STATEMENT_CLASS
