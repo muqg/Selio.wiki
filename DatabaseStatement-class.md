@@ -3,6 +3,8 @@
 
 Class respresents an extended version of [PDOStatement](http://php.net/manual/en/class.pdostatement.php). It extends execute method in order to make it throw [[DatabaseException|DatabaseException class]] instead of returning false on failure.
 
+---
+
 ## Methods
 #### execute
 ```PHP
