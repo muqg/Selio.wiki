@@ -1,4 +1,4 @@
-# selio\db
+# Namespace: selio\db
 ### Classes
 - [[Database|Database class]]
 - [[DatabaseConnection|DatabaseConnection class]]
