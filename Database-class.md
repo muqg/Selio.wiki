@@ -1,7 +1,7 @@
 # Database
-This class handles database connections via PDO. It also loads the database dataset file and attempts to keep track of active database connections.
-
 **Namespace:** [[selio\db|selio.db namespace]]
+
+This class handles database connections via [PDO](http://php.net/manual/en/class.pdo.php). It also loads the database dataset file and attempts to keep track of active database connections.
 
 ## Constants
 #### STATEMENT_CLASS
@@ -21,7 +21,7 @@ private static $dataset = null;
 ```
 **Type:** array
 
-Holds the db.php data preloaded on the first connection attempt.
+Holds the db.php data, preloaded on the first connection attempt.
 
 ---
 
@@ -31,8 +31,7 @@ private static $activeConnections = [];
 ```
 **Type:** array
 
-Holds the active connection objects. [Database::closeConnection()](#closeconnection) should be used in order to close a
-connection instantiated via this class.
+Holds the active connection objects. [Database::closeConnection()](#closeconnection) should be used in order to close a connection instantiated via this class.
 
 ---
 
