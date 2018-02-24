@@ -1,3 +1,4 @@
+# DatabaseConnection
 Class represents an extended version of [PDO](http://php.net/manual/en/class.pdo.php). It extends query and execution methods in order to make them throw [[DatabaseException|DatabaseException class]] instead of returning false on failure.
 
 **Namespace:** [[selio\db|selio.db namespace]]
