@@ -1,1 +1,20 @@
-asd
+## Main usage
+#### [[Installation|Installation]]
+#### [[Project structure|Project structure]]
+#### [[Core functionality|Core functionality]]
+#### [[Building pages|Building pages]]
+#### [[Building pages with components|Building pages with components]]
+#### [[Administration pages|Administration pages]]
+#### [[Handling AJAX|Handling AJAX]]
+#### [[Handling AJAX with components|Handling AJAX with components]]
+#### [[Routing|Routing]]
+#### [[Database connections|Database connections]]
+#### [[Events|Events]]
+#### [[Settings|Settings]]
+#### [[Localization|Localization]]
+
+---
+
+## Other
+#### [[init.php file|init.php file]]
+#### [[.htaccess file|.htaccess file]]
