@@ -1,6 +1,6 @@
 This class handles database connections via PDO. It also loads the database dataset file and attempts to keep track of active database connections.
 
-**Namespace:** \selio\db
+**Namespace:** [[selio\db|selio\db namespace]]
 
 # Constants
 #### STATEMENT_CLASS
