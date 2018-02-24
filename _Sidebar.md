@@ -1,4 +1,6 @@
-## [[Home|Home]]
+## [[Introduction|Introduction]]
 ## [[Installation|Installation]]
 ## [[Usage|Usage]]
 ## [[API|API]]
+## [[Changelog|Changelog]]
+## [[Versioning|Versioning]]
