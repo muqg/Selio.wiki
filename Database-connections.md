@@ -38,8 +38,8 @@ class classname extends Base {
     protected $db = 'connection_name';
 
     function __construct() {
-        parent::__construct(true); // This enables the automatic database connection.
-
+        // This enables the automatic database connection.
+        parent::__construct(true);
     }
 
 }
