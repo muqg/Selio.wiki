@@ -35,7 +35,7 @@ Holds the reference to the current page instance object.
 ```PHP
 public function initialize()
 ```
-Method is used to perform any initialization before building the component. It is also automatically called along the page's initialization method when [[routing|Routing]] to the component object.
+Method is used to perform any initialization before building the component. It is also called by Selio along the page's initialization method when [[routing|Routing]] to the component.
 
 ---
 
@@ -44,5 +44,7 @@ Method is used to perform any initialization before building the component. It i
 public function build()
 ```
 Used to build the component and output its contents. Not calling this method allows for the usage of its other features without rendering/building it and thus allowing for a simple component code reusage.
+
+This method is called by Selio in the place of the page's content method when [[routing|Routing]] to the component.
 
 ---
