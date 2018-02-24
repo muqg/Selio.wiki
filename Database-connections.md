@@ -1,0 +1,1 @@
+Selio manages database connections by using classes extending PHP's [PDO](http://php.net/manual/en/class.pdo.php) and [PDOStatement](http://php.net/manual/en/class.pdostatement.php) classes by adding minor improvements to them while still allowing to use Selio's database objects just like you would PDO and PDOStatement.
