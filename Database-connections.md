@@ -60,12 +60,3 @@ $yetAnotherConnection = $this->connectToDatabase('another_connection_name');
 ```PHP
 $connection = \selio\db\Database::connect('connection_name');
 ```
-
-## See also
-- [[Database class|Database class]]
-- [[DatabaseConnection class|DatabaseConnection class]]
-- [[DatabaseStatement class|DatabaseStatement class]]
-- [[Base class|Base class]]
-- [[PublicPage class|PublicPage class]]
-- [[Adminpage class|AdminPage class]]
-- [[AjaxPage class|AjaxPage class]]
