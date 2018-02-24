@@ -30,7 +30,7 @@ private static $activeConnections = [];
 ```
 **Type:** array
 
-Holds the active connection objects. [Database::closeConnection()](####closeConnection) should be used in order to close a
+Holds the active connection objects. [Database::closeConnection()](#closeConnection) should be used in order to close a
 connection instantiated via this class.
 
 ---
