@@ -2,7 +2,7 @@ This class handles database connections via PDO. It also loads the database data
 
 **Namespace:** [[selio\db|selio.db namespace]]
 
-# Constants
+## Constants
 #### STATEMENT_CLASS
 ```PHP
 const STATEMENT_CLASS = '\\selio\\db\\DatabaseStatement';
@@ -13,7 +13,7 @@ Holds the namespaced Selio class that is used instead of [PDOStatement](http://p
 
 ---
 
-# Properties
+## Properties
 #### dataset
 ```PHP
 private static $dataset = null;
@@ -35,7 +35,7 @@ connection instantiated via this class.
 
 ---
 
-# Methods
+## Methods
 #### connect
 ```PHP
 public static function connect(string $name) : DatabaseConnection
