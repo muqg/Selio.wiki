@@ -62,7 +62,7 @@ public final function call($subscription)
 
 Calls a subscribed function or method on the current event.
 
-- **$subscription** - The subscribed function or method. It is either a string name of a callable function or an array of object and its callable method name.
+- **$subscription** - The subscribed function or method. It is either a string name of a callable function or an array of object and its callable method name. The called subscription is passed `$this` event object as a first and only argument.
 
 ---
 
@@ -76,7 +76,7 @@ Getter method for the event [name](#name).
 ---
 
 #### getSubscription
-```
+```PHP
 public final function getSubscription() : mixed
 ```
 
