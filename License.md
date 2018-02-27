@@ -1,0 +1,1 @@
+Selio is [licensed](https://github.com/muqg/Selio/blob/master/LICENSE) under the MIT license. Though this should not discourage you from reusing the code in any way you like. I promise I won't claim anything even if you use this little project to become the next Google.
