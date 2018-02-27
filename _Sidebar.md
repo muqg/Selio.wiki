@@ -4,3 +4,4 @@
 ## [[API|API]]
 ## [[Changelog|Changelog]]
 ## [[Versioning|Versioning]]
+## [[License|License]]
