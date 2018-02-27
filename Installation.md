@@ -4,6 +4,8 @@ Download the [source](https://github.com/muqg/Selio) and move all contents from 
 - **db.php** containing [[database connections|Database connections]] information in format initially presented in the file. You should fill in any database information for [[database connections|Database connections]] that you would like to use. This can be changed at any time.
 - **.htpasswd** containing login information for the administration. The login information is in the same format as traditional **.htpasswd** files `username:password_hash` and is a temporary built-in method for authentication. The difference is that this file's password is encoded using [password_hash](http://php.net/manual/en/function.password-hash.php) function instead of [md5](https://en.wikipedia.org/wiki/MD5) which is traditionally used in **.htpasswd**. Default username is `selio` and password is `admin`. Feel free to manually change the username and password  so that they suit you.
 
+Also make sure to check Selio's [[.htaccess file|.htaccess file]] and modify it to match your needs.
+
 **Selio currently supports PHP 7.0+**
 
 > **Note:** Installation will be improved in the future in order to be made simpler and require less manual intervention.
