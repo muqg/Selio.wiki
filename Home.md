@@ -19,3 +19,4 @@ Head to the [[installation|Installation]] guide if you would like to check out m
 
 > **Selio is tested and runs on PHP 7.0 and above.**
 
+Now that you have made it that far, take a look at the sidebar to the right and enjoy...
