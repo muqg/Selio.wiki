@@ -18,5 +18,6 @@
 ---
 
 ## Other
+#### [[Base class|Base class usage]]
 #### [[init.php file|init.php file]]
 #### [[.htaccess file|.htaccess file]]
