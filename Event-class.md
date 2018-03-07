@@ -1,7 +1,7 @@
 # Event
 **Namespace:** [[selio|selio namespace]]
 ```PHP
-class Event
+class Event extends Base
 ```
 
 The standard Selio Event object class. An instance of this class is provided to each of the subscribed functions or methods as a first and only argument when called. Any data passed to the subscribers should be provided via this object. Therefore, passing an object extending this class can provide additional data and methods to the subscribers.
