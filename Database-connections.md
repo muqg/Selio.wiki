@@ -47,8 +47,8 @@ class classname extends Base {
 
 The automatically established database connection is stored in a protected property, accessible in any derived class:
 ```PHP
-protected $connection = null;
-``` 
+protected $db = null;
+```
 The connection can be used by calling `$this->connection`. Components of any type can use this very same connection instance in the same way as described, since it is mirrored off the currently executing main page object in the component's constructor.
 
 ## Manual database connections
@@ -62,5 +62,5 @@ $yetAnotherConnection = $this->connectToDatabase('another_connection_name');
 
 [[Base|Base class]] class' `connectToDatabase()` method is actually a wrapper around [[Database|Database class]]'s static `connect()` method and thus the latter can be used in classes and scripts that are not derived from [[Base|Base class]]:
 ```PHP
-$connection = \selio\db\Database::connect('connection_name');
+$db = \selio\db\Database::connect('connection_name');
 ```
