@@ -25,7 +25,7 @@ Returns the number of rows that were modified or deleted by the SQL statement yo
 ```PHP
 public function query($statement) : DatabaseStatement
 ```
-Executes an SQL statement, returning a result set as a [[DatabaseStatement|DatabaseStatement class]] object. Method is extended to throw a [[DatabaseException|DatabaseException class]] on failure instead of returning `false`. See [PDO::exec](http://php.net/manual/en/pdo.query.php) for more information.
+Executes an SQL statement, returning a result set as a [[DatabaseStatement|DatabaseStatement class]] object. Method is extended to throw a [[DatabaseException|DatabaseException class]] on failure instead of returning `false`. See [PDO::query](http://php.net/manual/en/pdo.query.php) for more information.
 
 - **$statement** - The SQL statement to prepare and execute. Data inside the query should be properly escaped.
 
