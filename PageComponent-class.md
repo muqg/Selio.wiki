@@ -11,9 +11,9 @@ While its constructor accepts no parameters it should always be called when over
 ---
 
 ## Properties
-#### db
+#### connection
 ```PHP
-protected $db;
+protected $connection;
 ```
 **Type:** [[DatabaseConnection|DatabaseConnection class]]
 

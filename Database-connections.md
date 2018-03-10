@@ -26,7 +26,7 @@ Automatic database connections can only be created by a class extending Selio's 
 ```PHP
 class classname extends PublicPage {
 
-    protected $db = 'connection_name';
+    protected $connection = 'connection_name';
 
 }
 ```
@@ -35,7 +35,7 @@ Automatic database connections can also be created by any class extending [[Base
 ```PHP
 class classname extends Base {
 
-    protected $db = 'connection_name';
+    protected $connection = 'connection_name';
 
     function __construct() {
         // This enables the automatic database connection.
@@ -47,7 +47,7 @@ class classname extends Base {
 
 The automatically established database connection is stored in a protected property, accessible in any derived class:
 ```PHP
-protected $db = null;
+protected $connection = null;
 ```
 The connection can be used by calling `$this->connection`. Components of any type can use this very same connection instance in the same way as described, since it is mirrored off the currently executing main page object in the component's constructor.
 
@@ -62,5 +62,5 @@ $yetAnotherConnection = $this->connectToDatabase('another_connection_name');
 
 [[Base|Base class]] class' `connectToDatabase()` method is actually a wrapper around [[Database|Database class]]'s static `connect()` method and thus the latter can be used in classes and scripts that are not derived from [[Base|Base class]]:
 ```PHP
-$db = \selio\db\Database::connect('connection_name');
+$connection = \selio\db\Database::connect('connection_name');
 ```
