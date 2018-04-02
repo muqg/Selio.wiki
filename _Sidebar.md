@@ -1,4 +1,5 @@
 ## [[Introduction|Home]]
+## [[Quickstart|Quickstart]]
 ## [[Installation|Installation]]
 ## [[Usage|Usage]]
 ## [[API|API]]
